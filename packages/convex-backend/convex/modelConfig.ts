@@ -1,6 +1,7 @@
 export type ImageModelId =
   | "gemini-2.5-flash-image"
   | "gemini-3-pro-image-preview"
+  | "gemini-nano-banana-3"
   | "~openai/gpt-latest";
 
 export type ImageModelConfig = {
@@ -22,6 +23,12 @@ export const IMAGE_MODELS: ImageModelConfig[] = [
     label: "Gemini 3 Pro Preview",
     openRouterModel: "google/gemini-3-pro-image-preview",
     creditCost: 2,
+  },
+  {
+    id: "gemini-nano-banana-3",
+    label: "Nano Banana 3",
+    openRouterModel: "google/gemini-nano-banana-3",
+    creditCost: 3,
   },
   {
     id: "~openai/gpt-latest",
